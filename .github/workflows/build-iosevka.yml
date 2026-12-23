@@ -1,0 +1,37 @@
+name: Build Iosevka Custom
+on:
+  workflow_dispatch: # 手动触发
+  push:
+    paths:
+      - private-build-plans.toml
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Install system dependencies
+        run: |
+          sudo apt update
+          sudo apt install -y ttfautohint
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Build font
+        run: |
+          npm run build -- ttf::IosevkaThinking
+
+      - name: Upload built fonts
+        uses: actions/upload-artifact@v4
+        with:
+          name: iosevka-custom-font
+          path: dist/
