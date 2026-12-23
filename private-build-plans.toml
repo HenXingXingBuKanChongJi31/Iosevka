@@ -69,12 +69,6 @@ menu = "italic"
 css = "italic"
 
 
-[buildPlans.IosevkaThinking]
-family = "Iosevka Thinking"
-spacing = "normal"
-serifs = "sans"
-noCvSs = false
-exportGlyphNames = false
 
 [buildPlans.IosevkaThinking.variants.design]
 one = "no-base-top-cut"
