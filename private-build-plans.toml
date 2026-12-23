@@ -1,0 +1,212 @@
+[buildPlans.IosevkaThinking]
+family = "Iosevka Thinking"
+spacing = "normal"
+serifs = "sans"
+noCvSs = false
+exportGlyphNames = false
+
+# Weights
+[buildPlans.IosevkaThinking.weights.Thin]
+shape = 100
+menu = 100
+css = 100
+[buildPlans.IosevkaThinking.weights.ExtraLight]
+shape = 200
+menu = 200
+css = 200
+[buildPlans.IosevkaThinking.weights.Light]
+shape = 300
+menu = 300
+css = 300
+[buildPlans.IosevkaThinking.weights.Regular]
+shape = 400
+menu = 400
+css = 400
+[buildPlans.IosevkaThinking.weights.Medium]
+shape = 500
+menu = 500
+css = 500
+[buildPlans.IosevkaThinking.weights.SemiBold]
+shape = 600
+menu = 600
+css = 600
+[buildPlans.IosevkaThinking.weights.Bold]
+shape = 700
+menu = 700
+css = 700
+[buildPlans.IosevkaThinking.weights.ExtraBold]
+shape = 800
+menu = 800
+css = 800
+[buildPlans.IosevkaThinking.weights.Black]
+shape = 900
+menu = 900
+css = 900
+
+# Widths
+[buildPlans.IosevkaThinking.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
+
+# Slopes
+[buildPlans.IosevkaThinking.slopes.Upright]
+angle = 0
+shape = "upright"
+menu = "upright"
+css = "normal"
+
+[buildPlans.IosevkaThinking.slopes.Oblique]
+angle = 9.4
+shape = "oblique"
+menu = "oblique"
+css = "oblique"
+
+[buildPlans.IosevkaThinking.slopes.Italic]
+angle = 9.4
+shape = "italic"
+menu = "italic"
+css = "italic"
+
+
+[buildPlans.IosevkaThinking]
+family = "Iosevka Thinking"
+spacing = "normal"
+serifs = "sans"
+noCvSs = false
+exportGlyphNames = false
+
+[buildPlans.IosevkaThinking.variants.design]
+one = "no-base-top-cut"
+four = "semi-open-non-crossing-serifless"
+five = "oblique-flat-hook-serifless"
+six = "open-contour"
+seven = "bend-serifed-crossbar"
+eight = "crossing-asymmetric"
+nine = "open-contour"
+zero = "oval-slashed-split"
+capital-a = "curly-serifless"
+capital-b = "standard-interrupted-serifless"
+capital-c = "unilateral-serifed"
+capital-d = "more-rounded-serifless"
+capital-g = "flat-bottom-serifed-capped"
+capital-j = "flat-hook-serifed"
+capital-k = "curly-bottom-right-serifed"
+capital-m = "hanging-serifless"
+capital-n = "asymmetric-serifless"
+capital-p = "open-serifless"
+capital-q = "open-swash"
+capital-r = "curly-open-bottom-right-serifed"
+capital-s = "unilateral-serifed"
+capital-t = "serifless"
+capital-u = "flat-bottom-serifless"
+capital-v = "curly-serifless"
+capital-w = "curly-asymmetric-serifless"
+capital-x = "curly-serifless"
+capital-y = "curly-serifless"
+capital-z = "curly-serifless-with-crossbar"
+a = "double-storey-flat-bottom-serifless"
+b = "flat-bottom-motion-serifed"
+c = "unilateral-serifed"
+d = "flat-bottom-top-serifed"
+f = "narrow-tailed"
+g = "double-storey-open"
+h = "straight-top-left-serifed"
+i = "semi-tailed"
+j = "flat-hook-serifed"
+k = "symmetric-touching-top-left-and-bottom-right-serifed"
+l = "serifed-semi-tailed"
+m = "flat-top-top-left-serifed"
+n = "flat-top-straight-top-left-serifed"
+p = "flat-top-motion-serifed"
+q = "flat-top-tailed-motion-serifed"
+r = "flat-top-top-serifed"
+s = "unilateral-serifed"
+t = "bent-hook"
+u = "flat-bottom-motion-serifed"
+v = "curly-motion-serifed"
+w = "curly-flat-top-motion-serifed"
+x = "cursive"
+y = "cursive-flat-hook-motion-serifed"
+z = "curly-top-serifed-with-crossbar"
+capital-eszet = "rounded-serifless"
+long-s = "bent-hook-tailed"
+eszet = "sulzbacher-tailed-serifless"
+capital-thorn = "motion-serifed"
+lower-thorn = "motion-serifed"
+capital-gamma = "top-right-serifed"
+lower-gamma = "casual-serifed"
+capital-delta = "curly"
+lower-delta = "rounded"
+lower-zeta = "straight-tail"
+lower-eta = "flat-top-motion-serifed"
+lower-theta = "cursive"
+lower-iota = "flat-tailed"
+lower-kappa = "curly-top-left-and-bottom-right-serifed"
+capital-lambda = "curly-top-serifed"
+lower-lambda = "curly-tailed-turn"
+lower-mu = "flat-bottom-motion-serifed"
+lower-nu = "casual-serifed"
+lower-xi = "rounded-straight-tail"
+lower-pi = "diagonal-tailed"
+lower-final-sigma = "straight-tail"
+lower-tau = "semi-tailed"
+lower-upsilon = "casual-serifed"
+lower-phi = "straight"
+lower-chi = "curly-bilateral-motion-serifed"
+lower-psi = "serifed"
+cyrl-a = "double-storey-flat-bottom-serifed"
+cyrl-ve = "standard-unilateral-serifed"
+cyrl-capital-zhe = "cursive"
+cyrl-zhe = "cursive"
+cyrl-capital-ze = "unilateral-serifed"
+cyrl-ze = "tall-unilateral-serifed"
+cyrl-capital-ka = "symmetric-connected-tri-serifed"
+cyrl-ka = "symmetric-connected-top-left-and-bottom-right-serifed"
+cyrl-em = "flat-bottom-motion-serifed"
+cyrl-capital-en = "top-left-serifed"
+cyrl-en = "top-left-serifed"
+cyrl-capital-er = "closed-motion-serifed"
+cyrl-er = "eared-motion-serifed"
+cyrl-capital-u = "curly-turn-serifless"
+cyrl-u = "curly-turn-motion-serifed"
+cyrl-ef = "split-top-serifed"
+cyrl-che = "tailed"
+cyrl-yery = "corner-tailed"
+cyrl-capital-e = "unilateral-mid-serifed"
+cyrl-e = "unilateral-mid-serifed"
+cyrl-capital-ya = "curly-open-motion-serifed"
+cyrl-ya = "straight-open-tailed-motion-serifed"
+tittle = "square"
+diacritic-dot = "square"
+punctuation-dot = "square"
+braille-dot = "square"
+ellipsis-density = "dense"
+asterisk = "turn-hex-mid"
+underscore = "above-baseline"
+caret = "high"
+paren = "flat-arc"
+brace = "curly-flat-boundary"
+guillemet = "straight"
+number-sign = "slanted-open-tall"
+ampersand = "et-tailed"
+at = "fourfold-solid-inner-tall"
+dollar = "interrupted"
+cent = "bar-interrupted"
+question = "corner"
+pilcrow = "high"
+micro-sign = "flat-bottom-motion-serifed"
+decorative-angle-brackets = "middle"
+lig-ltgteq = "slanted"
+lig-neq = "more-slanted"
+lig-plus-chain = "with-notch"
+lig-double-arrow-bar = "with-notch"
+lig-single-arrow-bar = "with-notch"
+
+  [buildPlans.IosevkaThinking.ligations]
+  inherits = "dlig"
+
+[buildPlans.IosevkaThinking.widths.Normal]
+shape = 500
+menu = 5
+css = "normal"
