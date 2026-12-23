@@ -199,8 +199,3 @@ lig-single-arrow-bar = "with-notch"
 
   [buildPlans.IosevkaThinking.ligations]
   inherits = "dlig"
-
-[buildPlans.IosevkaThinking.widths.Normal]
-shape = 500
-menu = 5
-css = "normal"
